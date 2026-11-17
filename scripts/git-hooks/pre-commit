@@ -1,0 +1,4 @@
+#!/bin/sh
+# Git can start hooks with a minimal PATH, such as from a desktop app.
+export PATH="$PATH:$HOME/.bun/bin:/opt/homebrew/bin:/usr/local/bin"
+exec bun --no-env-file scripts/pre-commit.ts "$@"

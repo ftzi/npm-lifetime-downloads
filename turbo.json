@@ -1,0 +1,17 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "ui": "stream",
+  "noUpdateNotifier": true,
+  "globalDependencies": [
+    "tsconfig.base.json",
+    "oxlint.config.ts",
+    "oxfmt.config.ts",
+    "bun.lock"
+  ],
+  "tasks": {
+    "test": {
+      "outputs": [],
+      "outputLogs": "errors-only"
+    }
+  }
+}
