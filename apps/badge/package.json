@@ -4,17 +4,19 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "deploy": "wrangler deploy",
     "test": "AGENT=1 bun test --parallel --concurrent"
   },
   "dependencies": {
-    "@logtape/logtape": "2.4.2",
-    "@logtape/redaction": "2.4.2",
+    "@logtape/logtape": "2.4.3",
+    "@logtape/redaction": "2.4.3",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@logtape/testing": "2.4.2",
-    "@logtape/testing-bun": "2.4.2",
-    "@types/node": "26.6.6",
-    "bun-types": "1.4.4"
+    "@logtape/testing": "2.4.3",
+    "@logtape/testing-bun": "2.4.3",
+    "@types/node": "26.6.12",
+    "bun-types": "1.4.5",
+    "wrangler": "4.173.1"
   }
 }

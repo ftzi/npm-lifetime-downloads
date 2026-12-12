@@ -28,6 +28,7 @@ test("keeps credentials out of log output and leaves every line valid JSON", () 
       cookie: "session=abc",
       quoted: `he said "Bearer ${jwt}"`,
       error: failure,
+      stack: failure.stack,
     },
     timestamp: Date.parse("2026-11-17T00:00:00Z"),
   };
@@ -52,7 +53,10 @@ test("keeps credentials out of log output and leaves every line valid JSON", () 
       },
     },
   });
-  expect(parsed).toHaveProperty("properties.error.stack");
+  expect(parsed).toHaveProperty(
+    "properties.stack",
+    expect.stringContaining('Error: npm rejected "Bearer [JWT REDACTED]"\n')
+  );
   expect(parsed).not.toHaveProperty("properties.authorization");
   expect(parsed).not.toHaveProperty("properties.cookie");
 });

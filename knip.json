@@ -5,7 +5,7 @@
       "entry": ["scripts/*.ts"]
     },
     "apps/badge": {
-      "entry": ["api/*.ts", "src/test-logtape.ts"]
+      "entry": ["src/worker.ts", "src/test-logtape.ts"]
     }
   }
 }

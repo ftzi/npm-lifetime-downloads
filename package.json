@@ -20,26 +20,26 @@
     "ok:ci": "bun workflow:check && bun typecheck && bun knip && bun sherif && bun lint && turbo run test"
   },
   "devDependencies": {
-    "@actions/workflow-parser": "0.3.61",
-    "@logtape/lint": "2.4.2",
-    "@types/node": "26.6.6",
-    "bun-types": "1.4.4",
-    "eslint-plugin-turbo": "2.11.11",
-    "knip": "6.45.1",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "@actions/workflow-parser": "0.3.62",
+    "@logtape/lint": "2.4.3",
+    "@types/node": "26.6.12",
+    "bun-types": "1.4.5",
+    "eslint-plugin-turbo": "2.11.14",
+    "knip": "6.55.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "oxlint-tsgolint": "7.0.2009",
     "sherif": "1.13.0",
-    "turbo": "2.11.11",
+    "turbo": "2.11.14",
     "typescript": "7.0.2",
-    "ultracite": "8.2.1",
+    "ultracite": "8.3.2",
     "zod": "4.6.7"
   },
   "devEngines": {
     "packageManager": {
       "name": "bun",
-      "version": "1.4.4"
+      "version": "1.4.5"
     }
   },
-  "packageManager": "bun@1.4.4"
+  "packageManager": "bun@1.4.5"
 }

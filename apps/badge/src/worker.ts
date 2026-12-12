@@ -1,15 +1,15 @@
 import { withContext } from "@logtape/logtape";
 
-import { handleBadgeRequest } from "../src/handler.js";
-import { configureObserve } from "../src/observe.js";
+import { handleRequest } from "./handler.js";
+import { configureObserve } from "./observe.js";
 
-await configureObserve();
+configureObserve();
 
 export default {
   fetch: async (request: Request): Promise<Response> =>
     await withContext(
       { requestId: crypto.randomUUID() },
       async () =>
-        await handleBadgeRequest({ request, now: new Date(), fetchJson: fetch })
+        await handleRequest({ request, now: new Date(), fetchJson: fetch })
     ),
 };

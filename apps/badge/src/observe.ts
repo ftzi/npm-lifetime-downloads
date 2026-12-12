@@ -1,7 +1,7 @@
 import { AsyncLocalStorage } from "node:async_hooks";
 
 import {
-  configure,
+  configureSync,
   getConsoleSink,
   getJsonLinesFormatter,
 } from "@logtape/logtape";
@@ -39,8 +39,8 @@ export const createLogSink = (output: Console): Sink =>
     /cookie/iu,
   ]);
 
-export const configureObserve = async (): Promise<void> => {
-  await configure({
+export const configureObserve = (): void => {
+  configureSync({
     sinks: { console: createLogSink(console) },
     loggers: [
       {

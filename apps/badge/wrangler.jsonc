@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "npm-lifetime-downloads",
+  "main": "src/worker.ts",
+  // From 2026-08-04 on, Node.js APIs such as AsyncLocalStorage, which LogTape keeps request context in, are on by default.
+  "compatibility_date": "2026-12-12",
+  "workers_dev": true,
+  // Cloudflare answers repeat requests from its cache, as each response's Cache-Control allows, without running the Worker.
+  // https://developers.cloudflare.com/workers/cache/
+  "cache": { "enabled": true },
+  "observability": { "enabled": true },
+}
