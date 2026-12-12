@@ -24,10 +24,10 @@ A downloads badge that counts every npm download your package ever had, not just
 Add this to your README, with your package name in place of `PACKAGE`.
 
 ```md
-[![downloads](https://img.shields.io/endpoint?url=https://npm-lifetime-downloads.vercel.app/PACKAGE)](https://www.npmjs.com/package/PACKAGE)
+[![downloads](https://img.shields.io/endpoint?url=https://npm-lifetime-downloads.squiredog.workers.dev/PACKAGE)](https://www.npmjs.com/package/PACKAGE)
 ```
 
-Scoped packages work the same way, as in `https://npm-lifetime-downloads.vercel.app/@scope/name`.
+Scoped packages work the same way, as in `https://npm-lifetime-downloads.squiredog.workers.dev/@scope/name`.
 
 The badge is drawn by [Shields.io](https://shields.io), so its [style options](https://shields.io/badges/endpoint-badge) work too. For example, add `&style=flat-square` or `&label=installs` to the badge address.
 
