@@ -11,7 +11,7 @@
 
 <h4>
 
-A downloads badge that counts every npm download your package ever had, not just the last 18 months.
+A downloads badge that counts every npm download your package ever had, not just the [last 18 months](https://github.com/badges/shields/issues/1278) like the [Shields.io](https://shields.io) total downloads badge.
 
 </h4>
 
