@@ -1,3 +1,0 @@
-[test]
-preload = ["./src/test-logtape.ts"]
-onlyFailures = true

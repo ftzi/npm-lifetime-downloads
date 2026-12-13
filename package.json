@@ -3,37 +3,37 @@
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
-  "workspaces": [
-    "apps/*"
-  ],
   "type": "module",
   "scripts": {
-    "setup": "bun scripts/setup.ts",
+    "prepare": "husky",
+    "deploy": "wrangler deploy",
     "format": "oxlint --fix --deny-warnings && oxfmt .",
     "lint": "oxlint --deny-warnings && oxfmt --check",
-    "typecheck": "bun scripts/check-tsconfig-references.ts && bun check -b",
-    "test": "turbo run test",
+    "typecheck": "bun check",
+    "test": "AGENT=1 bun test --parallel --concurrent",
     "knip": "knip --no-config-hints",
-    "sherif": "sherif",
-    "workflow:check": "bun scripts/check-workflows.ts",
-    "ok": "bun workflow:check && bun typecheck && bun knip && bun sherif && bun format && turbo run test",
-    "ok:ci": "bun workflow:check && bun typecheck && bun knip && bun sherif && bun lint && turbo run test"
+    "ok": "bun typecheck && bun knip && bun format && bun run test",
+    "ok:ci": "bun typecheck && bun knip && bun lint && bun run test"
+  },
+  "dependencies": {
+    "@logtape/logtape": "2.4.3",
+    "@logtape/redaction": "2.4.3",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@actions/workflow-parser": "0.3.62",
     "@logtape/lint": "2.4.3",
+    "@logtape/testing": "2.4.3",
+    "@logtape/testing-bun": "2.4.3",
     "@types/node": "26.6.12",
     "bun-types": "1.4.5",
-    "eslint-plugin-turbo": "2.11.14",
+    "husky": "9.1.7",
     "knip": "6.55.0",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
-    "sherif": "1.13.0",
-    "turbo": "2.11.14",
     "typescript": "7.0.2",
     "ultracite": "8.3.2",
-    "zod": "4.6.7"
+    "wrangler": "4.173.1"
   },
   "devEngines": {
     "packageManager": {

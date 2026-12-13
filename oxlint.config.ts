@@ -6,10 +6,7 @@ export default defineConfig({
   // Oxlint does not carry `env` through `extends`.
   env: core.env,
   options: { typeAware: true, typeCheck: true },
-  jsPlugins: [
-    { name: "@logtape", specifier: "@logtape/lint/eslint" },
-    "eslint-plugin-turbo",
-  ],
+  jsPlugins: [{ name: "@logtape", specifier: "@logtape/lint/eslint" }],
   rules: {
     "typescript/consistent-type-definitions": ["error", "type"],
     "@logtape/no-dynamic-message": "error",
@@ -18,7 +15,6 @@ export default defineConfig({
     "@logtape/no-unrendered-properties": "error",
     "@logtape/prefer-lazy-evaluation": "error",
     "@logtape/require-meta-sink": "error",
-    "turbo/no-undeclared-env-vars": "error",
   },
   overrides: [
     {
@@ -40,10 +36,7 @@ export default defineConfig({
       },
     },
     {
-      files: [
-        "apps/badge/src/observe.test.ts",
-        "apps/badge/src/handler-log.test.ts",
-      ],
+      files: ["src/observe.test.ts", "src/handler-log.test.ts"],
       rules: { "no-restricted-imports": "off" },
     },
   ],

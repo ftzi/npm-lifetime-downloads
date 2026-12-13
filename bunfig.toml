@@ -2,3 +2,7 @@ telemetry = false
 
 [install]
 exact = true
+
+[test]
+preload = ["./src/test-logtape.ts"]
+onlyFailures = true
