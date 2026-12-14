@@ -40,3 +40,4 @@ The total downloads badge on Shields.io counts only the last 18 months, because 
 - Counts refresh once a day, like npm's own numbers.
 - Downloads before January 10, 2015 are not included, because npm has no record of them.
 - A package that does not exist shows "package not found".
+- To see the downloads since January 10, 2015 as a chart, open [npm-stat](https://npm-stat.com/charts.html?package=moment&from=2015-01-10) and put your package name after `package=` in its address. Its total can be a little lower than the badge, because npm-stat has a few days stored as zero.
